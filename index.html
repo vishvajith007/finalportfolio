@@ -110,7 +110,7 @@
     @keyframes blink { 50% { opacity: 0; } }
     .hero p.lead { font-size: 18px; color: var(--muted); max-width: 540px; margin: 0 0 32px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-    .socials { display: flex; gap: 12px; margin-top: 36px; }
+    .socials { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
     .socials a {
       padding: 8px 16px; border: 1px solid var(--line); border-radius: 10px;
       font-size: 14px; font-weight: 500; color: var(--muted); background: var(--surface);
@@ -201,6 +201,8 @@
 
     footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; }
     footer .container { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a:hover { color: var(--accent); }
 
     /* Reveal on scroll */
     .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s, transform .8s; }
@@ -434,9 +436,9 @@
               <a class="btn btn-ghost" href="#contact">Get in touch</a>
             </div>
             <div class="socials">
-              <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="https://x.com/" target="_blank" rel="noopener">X</a>
+              <a href="https://www.linkedin.com/in/vishva-jith-99870644a" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://www.instagram.com/vishva._.96" target="_blank" rel="noopener">Instagram</a>
+              <a href="mailto:vishvajith29007@gmail.com">Email</a>
             </div>
           </div>
 
@@ -709,7 +711,7 @@
             <div class="eyebrow">Contact</div>
             <h2 class="section-title">Let's build something great.</h2>
             <p>Have a project, an idea or just want to say hello? Send a message and I'll reply within a few days.</p>
-            <p><a class="grad-text" href="mailto:your@email.com" style="font-weight:600">your@email.com</a></p>
+            <p><a class="grad-text" href="mailto:vishvajith29007@gmail.com" style="font-weight:600">vishvajith29007@gmail.com</a></p>
           </div>
           <form id="form">
             <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required></div>
@@ -725,7 +727,12 @@
   <footer>
     <div class="container">
       <span>© <span id="year"></span> Vishvajith. All rights reserved.</span>
-      <a href="#top">Back to top ↑</a>
+      <div class="foot-links">
+        <a href="https://www.linkedin.com/in/vishva-jith-99870644a" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/vishva._.96" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:vishvajith29007@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
     </div>
   </footer>
 
@@ -901,13 +908,13 @@
       });
     }
 
-    // Contact form: opens the visitor's email app (replace your@email.com above and below)
+    // Contact form: opens the visitor's email app addressed to you
     document.getElementById('form').addEventListener('submit', e => {
       e.preventDefault();
       const f = e.target.elements;
       const subject = encodeURIComponent('Portfolio message from ' + f.name.value);
       const body = encodeURIComponent(f.msg.value + '\n\n— ' + f.name.value + ' (' + f.email.value + ')');
-      location.href = 'mailto:your@email.com?subject=' + subject + '&body=' + body;
+      location.href = 'mailto:vishvajith29007@gmail.com?subject=' + subject + '&body=' + body;
     });
   </script>
 </body>
